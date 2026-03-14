@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Задание 5: Управление размером</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        .controls {
+            margin: 20px;
+        }
+        button {
+            padding: 10px 30px;
+            font-size: 24px;
+            margin: 0 10px;
+            background-color: #2196F3;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #0b7dda;
+        }
+        button.minus {
+            background-color: #f44336;
+        }
+        button.minus:hover {
+            background-color: #da190b;
+        }
+        #square {
+            width: 100px;
+            height: 100px;
+            background-color: #ff5722;
+            margin: 30px auto;
+            transition: all 0.1s ease;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        #sizeDisplay {
+            font-size: 18px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Управление размером</h1>
+    <div id="square"></div>
+    <div id="sizeDisplay">Текущий размер: 100px</div>
+    <div class="controls">
+        <button id="increaseBtn" class="plus">+</button>
+        <button id="decreaseBtn" class="minus">-</button>
+    </div>
+    <div>
+        <button id="resetBtn" style="background-color: #9c27b0; font-size: 16px; padding: 8px 20px;">Сбросить</button>
+    </div>
+    <script src="zadanie5.js"></script>
+</body>
+
+</html>
